@@ -1,67 +1,59 @@
 {
-  "week": 460,
-  "date": "2026-11-20",
-  "theme": "Dread Sky Pirate Mod-Beard",
-  "updatedAt": "2026-11-17T20:52:50Z",
+  "week": 461,
+  "date": "2026-11-27",
+  "theme": "THat's One Cool Onion",
+  "updatedAt": "2026-11-28T07:44:08Z",
   "source": "Sincronización automática",
   "sourceUrl": "https://github.com/KevinAllenWiegand/ffxiv-fashion-report-v2",
   "slots": [
     {
       "type": "Head",
-      "hint": "Wild Whiskers",
+      "hint": "Peas And Onions",
       "items": [
-        "Dwarven Cotton Petasos Of Casting",
-        "Dwarven Cotton Petasos Of Healing",
-        "Dwarven Cotton Turban Of Aiming",
-        "Dwarven Cotton Turban Of Scouting",
-        "Dwarven Mythril Helm Of Fending",
-        "False Mustache",
-        "Saint's Cap"
+        "Onion Helm",
+        "Peregrine Helm",
+        "Red Onion Helm"
       ]
     },
     {
       "type": "Body",
-      "hint": "Mantle Of Mod",
+      "hint": "Too Cool",
       "items": [
-        "Rebel Coat",
-        "Urban Coat"
+        "Anemos Jacket",
+        "Leonhart Jacket",
+        "Scion Adventurer's Jacket"
       ]
     },
     {
-      "type": "Feet",
-      "hint": "Do Rats Fly",
+      "type": "Hands",
+      "hint": "The Great Sigmascape",
       "items": [
-        "Replica Sky Rat Hookboots Of Fending",
-        "Replica Sky Rat Hookboots Of Healing",
-        "Replica Sky Rat Hookboots Of Maiming",
-        "Replica Sky Rat Hookboots Of Scouting",
-        "Replica Sky Rat Ironclad Boots Of Aiming",
-        "Replica Sky Rat Ironclad Boots Of Casting",
-        "Replica Sky Rat Ironclad Boots Of Striking",
-        "Sky Rat Hookboots Of Fending",
-        "Sky Rat Hookboots Of Healing",
-        "Sky Rat Hookboots Of Maiming",
-        "Sky Rat Hookboots Of Scouting",
-        "Sky Rat Ironclad Boots Of Aiming",
-        "Sky Rat Ironclad Boots Of Casting",
-        "Sky Rat Ironclad Boots Of Striking"
+        "Carborundum Gauntlets Of Aiming",
+        "Carborundum Gauntlets of Fending",
+        "Carborundum Gauntlets of Maiming",
+        "Carborundum Gauntlets of Scouting",
+        "Carborundum Gauntlets of Striking",
+        "Carborundum Gloves Of Casting",
+        "Carborundum Gloves Of Healing",
+        "Diamond Gauntlets Of Aiming",
+        "Diamond Gauntlets of Fending",
+        "Diamond Gauntlets of Maiming",
+        "Diamond Gauntlets of Scouting",
+        "Diamond Gauntlets of Striking",
+        "Diamond Gloves Of Casting",
+        "Diamond Gloves Of Healing"
       ]
     },
     {
-      "type": "Neck",
-      "hint": "Jewels Of Yellow",
+      "type": "Legs",
+      "hint": "Star \"Studded\"",
       "items": [
-        "Allagan Choker Of Striking",
-        "Amber Choker",
-        "Augmented Ironworks Choker Of Aiming",
-        "Augmented Ironworks Choker Of Casting",
-        "Augmented Ironworks Choker Of Fending",
-        "Augmented Ironworks Choker Of Healing",
-        "Augmented Ironworks Choker Of Slaying",
-        "Helidor Choker",
-        "Sphene Choker",
-        "Topaz Choker",
-        "Wolf Amber Choker"
+        "Picaroon's Trousers Of Maiming",
+        "Picaroon's Trousers Of Scouting",
+        "Picaroon's Trousers Of Striking",
+        "Ramie Trousers Of Aiming",
+        "Ramie Trousers Of Scouting",
+        "Ramie Trousers Of Striking"
       ]
     }
   ]
