@@ -1,59 +1,70 @@
 {
-  "week": 461,
-  "date": "2026-11-27",
-  "theme": "THat's One Cool Onion",
-  "updatedAt": "2026-11-28T07:44:08Z",
+  "week": 462,
+  "date": "2026-12-04",
+  "theme": "Freezing Rituals",
+  "updatedAt": "2026-12-05T07:41:16Z",
   "source": "Sincronización automática",
   "sourceUrl": "https://github.com/KevinAllenWiegand/ffxiv-fashion-report-v2",
   "slots": [
     {
       "type": "Head",
-      "hint": "Peas And Onions",
+      "hint": "Allagan Attack",
       "items": [
-        "Onion Helm",
-        "Peregrine Helm",
-        "Red Onion Helm"
+        "Amon's Hat",
+        "Phlegethon's Mask",
+        "Scylla's Helm Of Casting",
+        "Scylla's Helm Of Healing",
+        "The Guardian's Helm Of Maiming",
+        "The Guardian's Helm Of Striking"
       ]
     },
     {
       "type": "Body",
-      "hint": "Too Cool",
+      "hint": "Imperial Couture",
       "items": [
-        "Anemos Jacket",
-        "Leonhart Jacket",
-        "Scion Adventurer's Jacket"
+        "Imperial Coat Of Aiming",
+        "Imperial Coat Of Casting",
+        "Imperial Coat Of Fending",
+        "Imperial Coat Of Healing",
+        "Imperial Coat Of Maiming",
+        "Imperial Coat Of Scouting",
+        "Imperial Coat Of Striking"
       ]
     },
     {
-      "type": "Hands",
-      "hint": "The Great Sigmascape",
+      "type": "Feet",
+      "hint": "Fur And Fluff",
       "items": [
-        "Carborundum Gauntlets Of Aiming",
-        "Carborundum Gauntlets of Fending",
-        "Carborundum Gauntlets of Maiming",
-        "Carborundum Gauntlets of Scouting",
-        "Carborundum Gauntlets of Striking",
-        "Carborundum Gloves Of Casting",
-        "Carborundum Gloves Of Healing",
-        "Diamond Gauntlets Of Aiming",
-        "Diamond Gauntlets of Fending",
-        "Diamond Gauntlets of Maiming",
-        "Diamond Gauntlets of Scouting",
-        "Diamond Gauntlets of Striking",
-        "Diamond Gloves Of Casting",
-        "Diamond Gloves Of Healing"
+        "Fighter's Jackboots",
+        "Fur-Lined Dhalmelskin Boots",
+        "Fur-Lined Gazelleskin Boots",
+        "Fur-Lined Saurian Boots",
+        "Glacial Boots",
+        "Highland Boots",
+        "Reindeer Hooves",
+        "Serpent Elite's Jackboots",
+        "Warrior's Jackboots"
       ]
     },
     {
-      "type": "Legs",
-      "hint": "Star \"Studded\"",
+      "type": "Neck",
+      "hint": "Simply Gorgeous",
       "items": [
-        "Picaroon's Trousers Of Maiming",
-        "Picaroon's Trousers Of Scouting",
-        "Picaroon's Trousers Of Striking",
-        "Ramie Trousers Of Aiming",
-        "Ramie Trousers Of Scouting",
-        "Ramie Trousers Of Striking"
+        "Classical Choker Of Aiming",
+        "Classical Choker Of Casting",
+        "Classical Choker Of Fending",
+        "Classical Choker Of Healing",
+        "Classical Choker Of Slaying",
+        "Genji Necklace Of Aiming",
+        "Genji Necklace Of Casting",
+        "Genji Necklace Of Fending",
+        "Genji Necklace Of Healing",
+        "Genji Necklace Of Slaying",
+        "Genta Necklace Of Aiming",
+        "Genta Necklace Of Casting",
+        "Genta Necklace Of Fending",
+        "Genta Necklace Of Healing",
+        "Genta Necklace Of Slaying"
       ]
     }
   ]
