@@ -1,70 +1,62 @@
 {
-  "week": 462,
-  "date": "2026-12-04",
-  "theme": "Freezing Rituals",
-  "updatedAt": "2026-12-05T07:41:16Z",
+  "week": 463,
+  "date": "2026-12-11",
+  "theme": "Sightseer of Erstwhile Civilizations",
+  "updatedAt": "2026-12-09T11:15:19Z",
   "source": "Sincronización automática",
   "sourceUrl": "https://github.com/KevinAllenWiegand/ffxiv-fashion-report-v2",
   "slots": [
     {
       "type": "Head",
-      "hint": "Allagan Attack",
+      "hint": "Ronkan Robes",
       "items": [
-        "Amon's Hat",
-        "Phlegethon's Mask",
-        "Scylla's Helm Of Casting",
-        "Scylla's Helm Of Healing",
-        "The Guardian's Helm Of Maiming",
-        "The Guardian's Helm Of Striking"
+        "Ronkan Bandana of Scouting",
+        "Ronkan Headband of Aiming",
+        "Ronkan Headband of Striking",
+        "Ronkan Helm of Fending",
+        "Ronkan Helm of Maiming",
+        "Ronkan Visor of Casting",
+        "Ronkan Visor of Healing"
       ]
     },
     {
-      "type": "Body",
-      "hint": "Imperial Couture",
+      "type": "Hands",
+      "hint": "Simply Saucer",
       "items": [
-        "Imperial Coat Of Aiming",
-        "Imperial Coat Of Casting",
-        "Imperial Coat Of Fending",
-        "Imperial Coat Of Healing",
-        "Imperial Coat Of Maiming",
-        "Imperial Coat Of Scouting",
-        "Imperial Coat Of Striking"
+        "Bunny Chief Loops",
+        "Bunny Loops",
+        "Gambler's Gloves"
       ]
     },
     {
       "type": "Feet",
-      "hint": "Fur And Fluff",
+      "hint": "The Great Sigmascape",
       "items": [
-        "Fighter's Jackboots",
-        "Fur-Lined Dhalmelskin Boots",
-        "Fur-Lined Gazelleskin Boots",
-        "Fur-Lined Saurian Boots",
-        "Glacial Boots",
-        "Highland Boots",
-        "Reindeer Hooves",
-        "Serpent Elite's Jackboots",
-        "Warrior's Jackboots"
+        "Carborundum Boots of Aiming",
+        "Carborundum Boots of Casting",
+        "Carborundum Boots of Healing",
+        "Carborundum Boots of Scouting",
+        "Carborundum Boots of Striking",
+        "Carborundum Greaves of Fending",
+        "Carborundum Greaves of Maiming",
+        "Diamond Boots of Aiming",
+        "Diamond Boots of Casting",
+        "Diamond Boots of Healing",
+        "Diamond Boots of Scouting",
+        "Diamond Boots of Striking",
+        "Diamond Greaves of Fending",
+        "Diamond Greaves of Maiming"
       ]
     },
     {
-      "type": "Neck",
-      "hint": "Simply Gorgeous",
+      "type": "Ring",
+      "hint": "Coiled Secondly",
       "items": [
-        "Classical Choker Of Aiming",
-        "Classical Choker Of Casting",
-        "Classical Choker Of Fending",
-        "Classical Choker Of Healing",
-        "Classical Choker Of Slaying",
-        "Genji Necklace Of Aiming",
-        "Genji Necklace Of Casting",
-        "Genji Necklace Of Fending",
-        "Genji Necklace Of Healing",
-        "Genji Necklace Of Slaying",
-        "Genta Necklace Of Aiming",
-        "Genta Necklace Of Casting",
-        "Genta Necklace Of Fending",
-        "Genta Necklace Of Healing",
-        "Genta Necklace Of Slaying"
+        "High Allagan Ring of Aiming",
+        "High Allagan Ring of Casting",
+        "High Allagan Ring of Fending",
+        "High Allagan Ring of Healing",
+        "High Allagan Ring of Slaying"
       ]
     }
   ]
