@@ -1,62 +1,66 @@
 {
-  "week": 463,
-  "date": "2026-12-11",
-  "theme": "Sightseer of Erstwhile Civilizations",
-  "updatedAt": "2026-12-09T11:15:19Z",
+  "week": 464,
+  "date": "2026-12-18",
+  "theme": "Majestic Jester",
+  "updatedAt": "2026-12-17T05:48:17Z",
   "source": "Sincronización automática",
   "sourceUrl": "https://github.com/KevinAllenWiegand/ffxiv-fashion-report-v2",
   "slots": [
     {
       "type": "Head",
-      "hint": "Ronkan Robes",
+      "hint": "Royal",
       "items": [
-        "Ronkan Bandana of Scouting",
-        "Ronkan Headband of Aiming",
-        "Ronkan Headband of Striking",
-        "Ronkan Helm of Fending",
-        "Ronkan Helm of Maiming",
-        "Ronkan Visor of Casting",
-        "Ronkan Visor of Healing"
+        "Butcher's Crown",
+        "Chronicler's Crown",
+        "Gambler's Crown",
+        "Paragon's Crown",
+        "Partisan's Crown",
+        "Warlord's Crown"
+      ]
+    },
+    {
+      "type": "Body",
+      "hint": "Born Bliaud",
+      "items": [
+        "Felt Bliaud",
+        "Linen Bliaud",
+        "Loyalist's Bliaud",
+        "Plundered Bliaud",
+        "Storm Private's Bliaud",
+        "Woolen Bliaud"
       ]
     },
     {
       "type": "Hands",
-      "hint": "Simply Saucer",
+      "hint": "Motley Crew",
       "items": [
-        "Bunny Chief Loops",
-        "Bunny Loops",
-        "Gambler's Gloves"
+        "Claws of the Beast",
+        "Clown's Shortgloves",
+        "Dragonskin Gloves of Aiming",
+        "Dragonskin Gloves of Casting",
+        "Dragonskin Gloves of Healing",
+        "Evenstar Gloves",
+        "Shikaree's Gloves"
       ]
     },
     {
-      "type": "Feet",
-      "hint": "The Great Sigmascape",
+      "type": "Legs",
+      "hint": "The Tale of Genji",
       "items": [
-        "Carborundum Boots of Aiming",
-        "Carborundum Boots of Casting",
-        "Carborundum Boots of Healing",
-        "Carborundum Boots of Scouting",
-        "Carborundum Boots of Striking",
-        "Carborundum Greaves of Fending",
-        "Carborundum Greaves of Maiming",
-        "Diamond Boots of Aiming",
-        "Diamond Boots of Casting",
-        "Diamond Boots of Healing",
-        "Diamond Boots of Scouting",
-        "Diamond Boots of Striking",
-        "Diamond Greaves of Fending",
-        "Diamond Greaves of Maiming"
-      ]
-    },
-    {
-      "type": "Ring",
-      "hint": "Coiled Secondly",
-      "items": [
-        "High Allagan Ring of Aiming",
-        "High Allagan Ring of Casting",
-        "High Allagan Ring of Fending",
-        "High Allagan Ring of Healing",
-        "High Allagan Ring of Slaying"
+        "Genji Tsutsu-Hakama of Aiming",
+        "Genji Tsutsu-Hakama of Casting",
+        "Genji Tsutsu-Hakama of Fending",
+        "Genji Tsutsu-Hakama of Healing",
+        "Genji Tsutsu-Hakama of Maiming",
+        "Genji Tsutsu-Hakama of Scouting",
+        "Genji Tsutsu-Hakama of Striking",
+        "Genta Tsutsu-Hakama of Aiming",
+        "Genta Tsutsu-Hakama of Casting",
+        "Genta Tsutsu-Hakama of Fending",
+        "Genta Tsutsu-Hakama of Healing",
+        "Genta Tsutsu-Hakama of Maiming",
+        "Genta Tsutsu-Hakama of Scouting",
+        "Genta Tsutsu-Hakama of Striking"
       ]
     }
   ]
