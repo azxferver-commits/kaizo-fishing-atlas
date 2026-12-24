@@ -1,66 +1,79 @@
 {
-  "week": 464,
-  "date": "2026-12-18",
-  "theme": "Majestic Jester",
-  "updatedAt": "2026-12-17T05:48:17Z",
+  "week": 465,
+  "date": "2026-12-25",
+  "theme": "Genji of the Flowered Crest",
+  "updatedAt": "2026-12-24T22:50:43Z",
   "source": "Sincronización automática",
   "sourceUrl": "https://github.com/KevinAllenWiegand/ffxiv-fashion-report-v2",
   "slots": [
     {
-      "type": "Head",
-      "hint": "Royal",
-      "items": [
-        "Butcher's Crown",
-        "Chronicler's Crown",
-        "Gambler's Crown",
-        "Paragon's Crown",
-        "Partisan's Crown",
-        "Warlord's Crown"
-      ]
-    },
-    {
       "type": "Body",
-      "hint": "Born Bliaud",
+      "hint": "The Tale of Genji",
       "items": [
-        "Felt Bliaud",
-        "Linen Bliaud",
-        "Loyalist's Bliaud",
-        "Plundered Bliaud",
-        "Storm Private's Bliaud",
-        "Woolen Bliaud"
+        "Genji Domaru of Casting",
+        "Genji Domaru of Healing",
+        "Genji Domaru of Striking",
+        "Genji Jin-Baori of Maiming",
+        "Genji Jin-Baori of Scouting",
+        "Genji Oyorol of Aiming",
+        "Genji Oyorol of Fending",
+        "Genta Domaru of Casting",
+        "Genta Domaru of Healing",
+        "Genta Domaru of Striking",
+        "Genta Jin-Baori of Maiming",
+        "Genta Jin-Baori of Scouting",
+        "Genta Oyorol of Aiming",
+        "Genta Oyorol of Fending"
       ]
     },
     {
       "type": "Hands",
-      "hint": "Motley Crew",
+      "hint": "C'est Chic",
       "items": [
-        "Claws of the Beast",
-        "Clown's Shortgloves",
-        "Dragonskin Gloves of Aiming",
-        "Dragonskin Gloves of Casting",
-        "Dragonskin Gloves of Healing",
-        "Evenstar Gloves",
-        "Shikaree's Gloves"
+        "False Nails",
+        "Sharlayan Conservator's Gloves",
+        "Sharlayan Custodian's Gloves",
+        "Sharlayan Emissary's Gloves",
+        "Sharlayan Pankratiast's Gloves",
+        "Sharlayan Pathmaker's Gloves",
+        "Sharlayan Philosopher's Gloves"
       ]
     },
     {
       "type": "Legs",
-      "hint": "The Tale of Genji",
+      "hint": "Floral Delight",
       "items": [
-        "Genji Tsutsu-Hakama of Aiming",
-        "Genji Tsutsu-Hakama of Casting",
-        "Genji Tsutsu-Hakama of Fending",
-        "Genji Tsutsu-Hakama of Healing",
-        "Genji Tsutsu-Hakama of Maiming",
-        "Genji Tsutsu-Hakama of Scouting",
-        "Genji Tsutsu-Hakama of Striking",
-        "Genta Tsutsu-Hakama of Aiming",
-        "Genta Tsutsu-Hakama of Casting",
-        "Genta Tsutsu-Hakama of Fending",
-        "Genta Tsutsu-Hakama of Healing",
-        "Genta Tsutsu-Hakama of Maiming",
-        "Genta Tsutsu-Hakama of Scouting",
-        "Genta Tsutsu-Hakama of Striking"
+        "Antiquated Tantra Galligaskins",
+        "Eastern Socialite's Skirt",
+        "Endless Summer Bottom",
+        "Isle Farmhand's Cutoffs",
+        "Shisui Kohakama of Healing",
+        "Shisui Kohakama of Scouting",
+        "Shisui Kohakama of Striking",
+        "Summer's Flame Pareo",
+        "Tantra Galligaskins",
+        "Yakaku Koshita"
+      ]
+    },
+    {
+      "type": "Feet",
+      "hint": "Crystarium Couture",
+      "items": [
+        "Augmented Crystarium Boots of Aiming",
+        "Augmented Crystarium Boots of Casting",
+        "Augmented Crystarium Boots of Scouting",
+        "Augmented Crystarium Shoes of Healing",
+        "Augmented Crystarium Shoes of Striking",
+        "Augmented Crystarium Thighboots of Fending",
+        "Augmented Crystarium Thighboots of Maiming",
+        "Crystarium Boots of Aiming",
+        "Crystarium Boots of Casting",
+        "Crystarium Boots of Scouting",
+        "Crystarium Greaves",
+        "Crystarium Shoes of Healing",
+        "Crystarium Shoes of Striking",
+        "Crystarium Thighboots of Fending",
+        "Crystarium Thighboots of Maiming"
       ]
     }
   ]
